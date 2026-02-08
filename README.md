@@ -6,8 +6,6 @@ A Streamlit-based ATS (Applicant Tracking System) Resume Analyzer that evaluates
 
 ![ATS Resume Analyzer Demo](screenshots/ats-demo1)
 
-## Screenshot
-
 ![ATS Resume Analyzer Demo](screenshots/ats-demo2)
 
 
