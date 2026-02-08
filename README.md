@@ -2,6 +2,17 @@
 
 A Streamlit-based ATS (Applicant Tracking System) Resume Analyzer that evaluates resumes against job descriptions and provides actionable feedback.
 
+## Screenshot
+
+![ATS Resume Analyzer Demo](screenshots/ats-demo1)
+
+## Screenshot
+
+![ATS Resume Analyzer Demo](screenshots/ats-demo2)
+
+
+
+
 ## Features
 - Resume text analysis
 - Job description matching
